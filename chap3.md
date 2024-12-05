@@ -5,4 +5,4 @@
 
 ### 목록
 [3.1 소수판정법](https://github.com/Hanss3576/Study_ALGORITHM/blob/main/CHAP3/소수판정법/요약.md)  
-[3.2 유클리드 호제법](github.com/Hanss3576/Study_ALGORITHM/CHAP3/유클리드 호제법)  
+[3.2 유클리드 호제법](https://github.com/Hanss3576/Study_ALGORITHM/blob/main/CHAP3/유클리드 호제법/note.md)  
